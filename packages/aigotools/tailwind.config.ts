@@ -3,16 +3,16 @@ import type { Config } from "tailwindcss";
 import { nextui } from "@nextui-org/react";
 
 const LightColors = [
-  "#FAFAFA",
-  "#F4F4F5",
-  "#E4E4E7",
-  "#D4D4D8",
-  "#A1A1AA",
-  "#71717A",
-  "#52525B",
-  "#3F3F46",
-  "#27272A",
-  "#18181B",
+  "#FDF2F8", // 粉色背景
+  "#FCE7F3", // 浅粉色
+  "#FBCFE8", // 中浅粉色
+  "#F9A8D4", // 中粉色
+  "#F472B6", // 亮粉色
+  "#EC4899", // 主粉色
+  "#DB2777", // 深粉色
+  "#BE185D", // 更深粉色
+  "#9D174D", // 暗粉色
+  "#831843", // 最深粉色
 ];
 
 const DarkColors = [...LightColors].reverse();

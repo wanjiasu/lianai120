@@ -15,10 +15,10 @@ export default function CategoryTag({
   return (
     <span
       className={clsx(
-        "inline-block px-2 py-1 rounded bg-blue-500 text-white hover:px-4 hover:rounded-none hover:bg-blue-700 text-sm font-medium cursor-pointer transition-all",
+        "inline-block px-3 py-2 rounded-full bg-gradient-to-r from-pink-400 to-pink-500 text-white hover:from-pink-500 hover:to-pink-600 hover:scale-105 text-sm font-medium cursor-pointer transition-all duration-300 soft-shadow",
         className,
         {
-          "!bg-blue-700": active,
+          "!bg-gradient-to-r !from-pink-600 !to-pink-700 scale-105": active,
         },
       )}
       onClick={onClick}

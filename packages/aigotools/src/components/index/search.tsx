@@ -73,7 +73,7 @@ export default function Search({
     <Dropdown placement="bottom-end">
       <DropdownTrigger>
         <History
-          className="text-primary-400 hover:text-default-foreground transition-all cursor-pointer"
+          className="text-pink-400 hover:text-pink-600 transition-all cursor-pointer"
           size={16}
           strokeWidth={3}
         />
@@ -124,9 +124,9 @@ export default function Search({
           <Input
             classNames={{
               input:
-                "text-center font-semibold placeholder:transition-all placeholder:text-primary-300 placeholder:font-semibold group-hover:placeholder:text-primary-400 group-data-[focus=true]:placeholder:text-primary-400",
+                "text-center font-semibold placeholder:transition-all placeholder:text-pink-400 placeholder:font-semibold group-hover:placeholder:text-pink-500 group-data-[focus=true]:placeholder:text-pink-600",
               mainWrapper: "group",
-              inputWrapper: "!border-primary-900",
+              inputWrapper: "!border-pink-300 hover:!border-pink-400 focus-within:!border-pink-500 bg-white/80 backdrop-blur-sm soft-shadow",
             }}
             endContent={history}
             placeholder={t("searchPlaceholder")}
@@ -134,7 +134,7 @@ export default function Search({
             size="lg"
             startContent={
               <SearchIcon
-                className="text-primary-900 group-hover:text-primary-400 group-data-[focus=true]:text-default-foreground transition-all"
+                className="text-pink-500 group-hover:text-pink-600 group-data-[focus=true]:text-pink-700 transition-all"
                 size={16}
                 strokeWidth={3}
               />

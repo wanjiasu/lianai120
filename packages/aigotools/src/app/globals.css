@@ -2,13 +2,67 @@
 @tailwind components;
 @tailwind utilities;
 
-
 @layer base {
   :root {
     --transition-duration: 0.3s;
+    --pink-gradient: linear-gradient(135deg, #FDF2F8 0%, #FCE7F3 25%, #FBCFE8 50%, #F9A8D4 75%, #F472B6 100%);
+    --pink-soft-gradient: linear-gradient(135deg, #FDF2F8 0%, #FCE7F3 100%);
+    --pink-accent-gradient: linear-gradient(135deg, #F472B6 0%, #EC4899 100%);
   }
 
   html {
     transition: background-color var(--transition-duration), color var(--transition-duration);
+  }
+
+  body {
+    background: var(--pink-soft-gradient);
+    min-height: 100vh;
+  }
+
+  /* 美甲风格的装饰元素 */
+  .nail-dots::before {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: #F472B6;
+    border-radius: 50%;
+    box-shadow: 
+      15px 0 0 #EC4899,
+      30px 0 0 #F9A8D4,
+      45px 0 0 #FBCFE8;
+  }
+
+  /* 柔和的阴影效果 */
+  .soft-shadow {
+    box-shadow: 0 4px 20px rgba(244, 114, 182, 0.15);
+  }
+
+  /* 粉色渐变按钮 */
+  .pink-gradient-btn {
+    background: var(--pink-accent-gradient);
+    border: none;
+    color: white;
+    transition: all 0.3s ease;
+  }
+
+  .pink-gradient-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(244, 114, 182, 0.3);
+  }
+
+  /* 卡片样式 */
+  .nail-card {
+    background: rgba(253, 242, 248, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(244, 114, 182, 0.2);
+    border-radius: 16px;
+    transition: all 0.3s ease;
+  }
+
+  .nail-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(244, 114, 182, 0.2);
+    border-color: rgba(244, 114, 182, 0.4);
   }
 }
