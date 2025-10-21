@@ -6,8 +6,8 @@
     "dashboard": "Dashboard"
   },
   "footer": {
-    "slogan": "Search 10000+ Useful AI Tools By What You Need",
-    "submitATool": "Submit a Tool",
+    "slogan": "Connect Hearts Across Borders",
+    "submitATool": "Submit a Site",
     "aboutUs": "About Us",
     "contactUs": "Contact Us",
     "privacy": "Privacy",
@@ -24,56 +24,56 @@
     "categoryManage": "Category Manage"
   },
   "index": {
-    "slogan": "Navigate the Universe of AI",
+    "slogan": "Discover Love Without Limits",
     "featured": "Featured",
     "latest": "Latest",
-    "searchPlaceholder": "i want to write an article...",
+    "searchPlaceholder": "find dating sites, apps, communities...",
     "clearAll": "Clear All",
     "more": "More +"
   },
   "metadata": {
-    "title": "aiversetools.com",
-    "description": "AIverseTools is a leading AI tools directory and search engine. AIverseTools helps you discover the best AI tools,apps and services list and takes your personal and business productivity to the next level.",
-    "keywords": "Open source AI tools directory,AI tools directory, AI tool list, AI tools search engine, artificial inteligence applications,top ai tools, best ai tools directory, best ai tools, ai tools list"
+    "title": "Lianai120 - Global Dating Directory",
+    "description": "Lianai120 is the premier international dating directory. Discover the best dating sites, apps, and communities worldwide. Connect hearts across borders and find meaningful relationships globally.",
+    "keywords": "international dating, global dating sites, dating apps directory, cross-border relationships, international romance, dating platforms, global matchmaking, overseas dating"
   },
   "site": {
     "categories": "Categories",
-    "users": "Users of this tool",
+    "users": "Active Members",
     "pricings": "Pricing",
-    "topFeatures": "Top Features",
-    "usecases": "Usecases",
+    "topFeatures": "Key Features",
+    "usecases": "Perfect For",
     "visitSite": "Visit Site",
-    "upvote": "Upvote",
-    "relatedTools": "Related AI Tools",
-    "voteFailed": "Vote Failed",
+    "upvote": "Recommend",
+    "relatedTools": "Similar Dating Sites",
+    "voteFailed": "Recommendation Failed",
     "links": "Links",
     "loginPage": "Login",
     "registerPage": "Register",
-    "docPage": "Documentation",
+    "docPage": "Help Center",
     "pricingPage": "Pricing",
-    "relatedSearchs": "Related Searchs"
+    "relatedSearchs": "Related Searches"
   },
   "search": {
-    "metadata": { "title": "Search AI tools" },
-    "result": "Search Result",
-    "empty": "Oppos,no result...",
+    "metadata": { "title": "Search Dating Sites" },
+    "result": "Search Results",
+    "empty": "No dating sites found...",
     "loadMore": "Load More",
     "loadFailed": "Load Failed"
   },
   "submit": {
-    "metadata": { "title": "Submit yout AI Tool" },
-    "title": "Submit yout AI Tool",
-    "subTitle": "Submit your website in one minute",
-    "websiteName": "Website Name",
-    "websiteNamePlaceholder": "AIverseTools",
-    "websiteUrl": "Website Url",
-    "websiteUrlPlaceholder": "/",
+    "metadata": { "title": "Submit Your Dating Site" },
+    "title": "Submit Your Dating Site",
+    "subTitle": "Add your dating platform to our directory",
+    "websiteName": "Site Name",
+    "websiteNamePlaceholder": "Amazing Dating Site",
+    "websiteUrl": "Website URL",
+    "websiteUrlPlaceholder": "https://",
     "submit": "Submit",
-    "requireName": "Name is requireed",
-    "requireUrl": "Url is requireed",
-    "successSubmit": "Success Submit",
-    "failSubmit": "Fail to submit, please retry or contact us",
-    "request": "Add {code} to your website homepage, and then you can submit your website successfully for free！"
+    "requireName": "Site name is required",
+    "requireUrl": "URL is required",
+    "successSubmit": "Successfully Submitted",
+    "failSubmit": "Submission failed, please try again or contact us",
+    "request": "Add {code} to your website homepage, then you can submit your site for free!"
   },
 
   "reviewManage": {
